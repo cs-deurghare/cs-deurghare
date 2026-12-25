@@ -17,7 +17,7 @@ Hello, I'm Chandrashekhar Deurghare. I am a passionate Data Analyst Aspirant, I 
 * **Microsoft Excel Mastery** - [(Verify)](https://edu.skillcourse.in/view-certificate/SC-UUT1JVJEUY)
 * **Power Query Mastery** - [(Verify)](https://edu.skillcourse.in/view-certificate/SC-LT4XCB7A0R)
 * **Power BI Micro Course** - [(Verify)](https://edu.skillcourse.in/view-certificate/SC-YI44QOY2P7)
-
+* **Virtual Work Experience** - [(Verify)](https://github.com/cs-deurghare/cs-deurghare/blob/e2641b477b5ccd3e3ab1b9caeaa57e1155a6e9dc/Internship%20Complition%20Certificate.png)
 </br>
 
  ⌚**I Spent My Time On:**
